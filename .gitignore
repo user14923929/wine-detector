@@ -1,0 +1,18 @@
+# Binary
+*.exe
+
+# Temporary files (if compiled with the -save-temps flag)
+*.i
+*.o
+*.s
+
+# MSVC build artifacts
+*.obj
+*.pdb
+*.exp
+*.lib
+*.ilk
+
+# IDE
+.vscode/
+.idea/
